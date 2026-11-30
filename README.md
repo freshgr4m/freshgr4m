@@ -1,78 +1,40 @@
 <a href="https://www.francescomancino.it">
-  <img src="intestazione.png" alt="Francesco Mancino, Frontend & AI Engineer a Roma" width="100%">
+  <img src="header.png" alt="Francesco Mancino, Frontend & AI Engineer in Rome, Italy" width="100%">
 </a>
 
 <br>
 
-Sono **Francesco Mancino**, Frontend & AI Engineer a Roma. Progetto e sviluppo siti web, web app e automazioni AI, anche da remoto in tutta Italia. Qui trovi il codice dei miei progetti; le storie complete, con immagini e risultati, sono sul mio sito.
+I'm **Francesco Mancino**, a Frontend & AI Engineer based in Rome, Italy. I design and build websites, web apps and AI automations, for clients across Italy and remotely. Here you'll find the code behind my projects; the full case studies, with images and results, are on my website.
 
-**[francescomancino.it](https://www.francescomancino.it)** · [LinkedIn](https://www.linkedin.com/in/francesco-mancino-dev/) · [CV](https://www.francescomancino.it/assets/francesco-mancino-cv.pdf)
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="titolo-progetti-dark.png">
-  <img src="titolo-progetti-light.png" alt="Progetti in evidenza" width="100%">
-</picture>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.francescomancino.it/projects/leadsy-chatbot"><img src="progetto-leadsy-chatbot.jpg" alt="Leadsy Chatbot" width="100%"></a>
-      <br><b><a href="https://www.francescomancino.it/projects/leadsy-chatbot">Leadsy Chatbot</a></b>
-      <br><sub>React · OpenAI API · Supabase · RAG</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.francescomancino.it/projects/kardune"><img src="progetto-kardune.jpg" alt="Kardune" width="100%"></a>
-      <br><b><a href="https://www.francescomancino.it/projects/kardune">Kardune</a></b>
-      <br><sub>React · TypeScript · Three.js · PWA</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.francescomancino.it/projects/visio-ai"><img src="progetto-visio-ai.jpg" alt="VisurAI" width="100%"></a>
-      <br><b><a href="https://www.francescomancino.it/projects/visio-ai">VisurAI</a></b>
-      <br><sub>Python · OpenAI API · n8n</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.francescomancino.it/projects/portfolio-personale"><img src="progetto-portfolio-personale.jpg" alt="Portfolio personale" width="100%"></a>
-      <br><b><a href="https://www.francescomancino.it/projects/portfolio-personale">Portfolio personale</a></b>
-      <br><sub>Next.js · React · SEO · Vercel</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.francescomancino.it/projects/mockup-studio"><img src="progetto-mockup-studio.jpg" alt="Mockup Studio" width="100%"></a>
-      <br><b><a href="https://www.francescomancino.it/projects/mockup-studio">Mockup Studio</a></b>
-      <br><sub>Claude Artifacts · Canvas · WebGL</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.francescomancino.it/projects/contaree"><img src="progetto-contaree.jpg" alt="Contaree" width="100%"></a>
-      <br><b><a href="https://www.francescomancino.it/projects/contaree">Contaree</a></b>
-      <br><sub>Framer · React · GSAP · SEO</sub>
-    </td>
-  </tr>
-</table>
-
-**[Tutti i progetti sul sito →](https://www.francescomancino.it/projects)**
+<p>
+  <a href="https://www.francescomancino.it/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="btn-projects-dark.png"><img src="btn-projects-light.png" alt="See my projects" height="44"></picture></a>
+  <a href="https://www.francescomancino.it"><picture><source media="(prefers-color-scheme: dark)" srcset="btn-website-dark.png"><img src="btn-website-light.png" alt="Website" height="44"></picture></a>
+  <a href="https://www.linkedin.com/in/francesco-mancino-dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="btn-linkedin-dark.png"><img src="btn-linkedin-light.png" alt="LinkedIn" height="44"></picture></a>
+  <a href="https://www.francescomancino.it/assets/francesco-mancino-cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="btn-cv-dark.png"><img src="btn-cv-light.png" alt="CV" height="44"></picture></a>
+</p>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="titolo-strumenti-dark.png">
-  <img src="titolo-strumenti-light.png" alt="Strumenti che uso" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="title-tools-dark.png">
+  <img src="title-tools-light.png" alt="Tools I use" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="strumenti-dark.png">
-  <img src="strumenti-light.png" alt="React, Next.js, JavaScript, Tailwind CSS, Supabase, n8n, Claude, Python, Figma, Framer, WordPress" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="tools-dark.png">
+  <img src="tools-light.png" alt="React, Next.js, JavaScript, Tailwind CSS, Supabase, n8n, Claude, Python, Figma, Framer, WordPress" width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="titolo-contatti-dark.png">
-  <img src="titolo-contatti-light.png" alt="Lavoriamo insieme" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="title-contact-dark.png">
+  <img src="title-contact-light.png" alt="Let's work together" width="100%">
 </picture>
 
-Hai un sito, una web app o un'automazione AI da realizzare? Scrivimi dal [sito](https://www.francescomancino.it) o su [LinkedIn](https://www.linkedin.com/in/francesco-mancino-dev/).
+Need a website, a web app or an AI automation? Let's talk.
+
+<p>
+  <a href="https://www.francescomancino.it"><picture><source media="(prefers-color-scheme: dark)" srcset="btn-contact-dark.png"><img src="btn-contact-light.png" alt="Get in touch" height="44"></picture></a>
+  <a href="https://www.linkedin.com/in/francesco-mancino-dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="btn-linkedin-dark.png"><img src="btn-linkedin-light.png" alt="LinkedIn" height="44"></picture></a>
+</p>
